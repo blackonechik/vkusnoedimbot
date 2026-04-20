@@ -1,0 +1,14 @@
+{
+  "name": "vkusnoedem-bot",
+  "version": "1.0.0",
+  "description": "Demo Telegram food delivery bot for Moscow and Saint Petersburg",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "telegraf": "^4.16.3"
+  }
+}
